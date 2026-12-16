@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "hookah",
+      "title": "Кальяны"
+    },
+    {
+      "id": "kitchen",
+      "title": "Кухня"
+    },
+    {
+      "id": "drinks",
+      "title": "Напитки"
+    }
+  ],
+  "items": [
+    {
+      "id": "hookah-business",
+      "category": "hookah",
+      "name": "Кальян Business",
+      "description": "Black Burn, Darkside, Deus, Satyr, Musthave, Overdose, Element, Starline, Sebero и Sebero Black.",
+      "price": 1199,
+      "available": true
+    },
+    {
+      "id": "set-myasnoy",
+      "category": "kitchen",
+      "name": "Сет Мясной",
+      "description": "100 г охотничьих колбасок, 6 наггетсов, 4 стрипса, 4 крыла и соус BBQ.",
+      "price": 900,
+      "available": true
+    },
+    {
+      "id": "burger-pikantny",
+      "category": "kitchen",
+      "name": "Бургер Пикантный",
+      "description": "Острый бургер с куриной котлетой, соусом «Бургер», маринованным перцем халапеньо и луком фри.",
+      "price": 330,
+      "available": true
+    },
+    {
+      "id": "sea-buckthorn-tea",
+      "category": "drinks",
+      "name": "Облепиховый чай с мёдом",
+      "description": "Лёгкий чёрный чай с мятой, облепихой, свежим имбирём и натуральным мёдом.",
+      "price": 490,
+      "available": true
+    },
+    {
+      "id": "fries",
+      "category": "kitchen",
+      "name": "Картофель фри",
+      "description": "Хрустящий картофель фри в специях и соли.",
+      "price": 180,
+      "available": true
+    },
+    {
+      "id": "imported-soda",
+      "category": "drinks",
+      "name": "Импортные газировки",
+      "description": "Газировки производства Европы и Азии. Цены в ассортименте — от 180 до 280 ₽.",
+      "price": 240,
+      "available": true
+    },
+    {
+      "id": "cheesecake",
+      "category": "kitchen",
+      "name": "Чизкейк шоколадный",
+      "description": "Шоколадный чизкейк с карамельным топпингом.",
+      "price": 200,
+      "available": true
+    }
+  ]
+}
