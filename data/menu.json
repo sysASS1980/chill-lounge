@@ -61,7 +61,7 @@
       "name": "Импортные газировки",
       "description": "Газировки производства Европы и Азии. Цены в ассортименте — от 180 до 280 ₽.",
       "price": 240,
-      "available": false
+      "available": true
     },
     {
       "id": "cheesecake",
@@ -72,5 +72,5 @@
       "available": true
     }
   ],
-  "updatedAt": "2026-12-16T14:30:46.975Z"
+  "updatedAt": "2026-12-16T14:30:51.466Z"
 }
