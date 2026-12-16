@@ -20,7 +20,7 @@
       "category": "hookah",
       "name": "Кальян Business",
       "description": "Black Burn, Darkside, Deus, Satyr, Musthave, Overdose, Element, Starline, Sebero и Sebero Black.",
-      "price": 3000,
+      "price": 1990,
       "available": true
     },
     {
@@ -72,5 +72,5 @@
       "available": true
     }
   ],
-  "updatedAt": "2026-12-16T13:24:04.722Z"
+  "updatedAt": "2026-12-16T13:25:00.365Z"
 }
