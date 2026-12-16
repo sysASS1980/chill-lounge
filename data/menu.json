@@ -28,7 +28,7 @@
       "category": "kitchen",
       "name": "Сет Мясной",
       "description": "100 г охотничьих колбасок, 6 наггетсов, 4 стрипса, 4 крыла и соус BBQ.",
-      "price": 900,
+      "price": 800,
       "available": true
     },
     {
@@ -72,5 +72,5 @@
       "available": true
     }
   ],
-  "updatedAt": "2026-12-16T14:30:51.466Z"
+  "updatedAt": "2026-12-16T14:47:23.582Z"
 }
